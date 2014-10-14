@@ -4,7 +4,7 @@ _Chaski framework - a Lightweight Framework for Wi-Fi Tethering in Android_
 
 Chaski is a framework for Android supporting the tethering between off-the-shelf Android devices. The main goal of developing such lightweight framework is to enable serendipitous communications between Android devices through common Wi-Fi. For this Wi-Fi networks in using the 802.11 in Infrastructure mode (1 Access Point and arbitrary number of clients) are created in ad-hoc manner. 
 
-This framework from gaining promising experiences when exploring core features of the Help Beacons system [#add link] and the Local Cloud [#add link] system. It is meant to support any Android developer to develop apps using the Wi-Fi tethering feature. 
+This framework originated from gaining promising experiences when exploring core features of two mobile ad-hoc systems [#add links]. The Chaski framework is meant to support any Android programmer to develop apps using the Wi-Fi tethering feature. 
 
 The main features of this framework include: 
 * Deploying a Wi-Fi access point
