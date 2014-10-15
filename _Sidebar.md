@@ -4,9 +4,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Manifest](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#manifest)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Manifest](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#layout)
+&nbsp;&nbsp;&nbsp;&nbsp;[Layout](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#layout)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Manifest](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#code)
+&nbsp;&nbsp;&nbsp;&nbsp;[Code](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#code)
 
 [Validate Implementation](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#validate-implementation)
 
