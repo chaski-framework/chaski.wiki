@@ -9,7 +9,7 @@ This framework originated from gaining promising experiences when exploring core
 The main features of this framework include: 
 * Deploying a Wi-Fi access point
 * Connecting to a Wi-Fi access point
-* Querying the number of clients
+* Querying the number of Wi-Fi clients
 
 The code for deploying contains parts which use via [Java Reflection](http://docs.oracle.com/javase/tutorial/reflect/) a hidden API in order to create programmatically a Wi-Fi network. On some Android devices, such as HTC devices, tests revealed that the firmware blocked the access to the hidden methods of the [android.net.wifi.WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class.
 
