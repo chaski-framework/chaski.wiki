@@ -15,4 +15,4 @@ The code for deploying contains parts which use a hidden API in order to create 
 
 This page documents the API (#add link). 
 
-Though, the easiest way is to see how to use the Chaski framework is to follow the .
+Though, the easiest way is to see how to use the Chaski framework is to follow the [getting started](https://github.com/chaski-framework/chaski/wiki/Getting-Started) section.
