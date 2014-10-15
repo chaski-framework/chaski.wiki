@@ -1,6 +1,6 @@
 #License
 
-### This work is distributed under the The MIT License (MIT)
+### The Chaski Framework is distributed under the The MIT License (MIT)
 
 Copyright (c) 2014
 
