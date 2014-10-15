@@ -13,4 +13,6 @@ The main features of this framework include:
 
 The code for deploying contains parts which use a hidden API in order to create programmatically a Wi-Fi network. On some Android devices, such as HTC devices, tests revealed that the firmware blocked the access to the hidden methods of the [android.net.wifi.WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class.
 
-This page documents the API (#add link). Further, two tutorials (#add link) demonstrate how to use the framework.
+This page documents the API (#add link). 
+
+Though, the easiest way is to see how to use the Chaski framework is to follow the .
