@@ -18,7 +18,7 @@
 
 ## Purpose
 
-This class serves to enables/disables a Beacon related Chaski Services. The App contains a toggle button to enable and disable a Beacon (a Wi-Fi network prefixed with the following sequence *#%). Further, It has an update button to re-create a beacon with new SSID (started with *#%). If a client connects to the beacon, the app displays the number of connected clients and their IP addresses.
+This class serves to enable /disables a Beacon related Chaski Services. The App contains a toggle button to enable and disable a Beacon (a Wi-Fi network prefixed with the following sequence *#% and containing some random data). Further, It has an update button to re-create a beacon with new SSID (started with *#%). If a client connects to the beacon, the app displays the number of connected clients and their IP addresses.
  
 ## Implementation 
 First of all, you need to bind your project to the Chaski framework. This can be accomplished in two ways, either you copy the binaries from the project or you set the Android properties of your project to link to the Chaski API. We will follow the latter approach. 
