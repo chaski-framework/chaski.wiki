@@ -1,3 +1,5 @@
-# How to write a Wi-Fi Client based on Chaski
+# How to Programatically Deploy a Wi-Fi hotspot with Chaski
 
-TBD
+## Purpose
+
+This app serves to use client related Chaski services. The App enables users to connect to a Beacon (a Wi-Fi network prefixed with the following sequence *#%) and to disconnect from a Beacon. Closing the app will turn off Wi-Fi.
