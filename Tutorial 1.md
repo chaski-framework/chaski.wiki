@@ -1,5 +1,8 @@
 !!! This site is under construction !!!
 
+[Validate Implementation](##Validate Implementation)
+
+
 # How to Programatically Deploy a Wi-Fi hotspot with Chaski
 
 ## Purpose
