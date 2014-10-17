@@ -103,7 +103,7 @@ bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
 To enable a Wi-Fi access point we need to call the **enableAp** method requiring the definition of a network name and a password. Note that the password should have a length of eight characters.
 
 ```
-mChaskiService.enableAp("MyNetwork","12345678");
+mChaskiService.enableAp("*#%Chaski","12345678");
 ```
 
 And to disable the access point simply call.
