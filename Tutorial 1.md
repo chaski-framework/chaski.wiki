@@ -16,7 +16,7 @@ The developed example application also tracks when devices connect to your acces
 
 #API
 
-Preliminary have a look at the[IChaskiService](c) interaface and[ChaskiConstants](b) classes.
+Preliminary have a look at the [IChaskiService](c) interaface and [ChaskiConstants](b) classes.
 
 # Setup
 
@@ -125,7 +125,7 @@ chaskiFilter.addAction(ChaskiConstants.CLIENTS_STATE_ACTION);
 registerReceiver(mBroadcastReceiver, chaskiFilter);
 Log.d(TAG, "Registered broadcast receiver.");
 ```
-## Handle events
+## Handle events accordingly...
 ```
 final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
