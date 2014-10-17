@@ -17,7 +17,7 @@ The complete code is available at the [examples repository](https://github.com/c
 
 Create an Android project. 
 
-Download the [chaskiapi.jar](x) binary and add it into the **libs **folder of your Android project.
+Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of your Android project.
 
 ## Layout
 
