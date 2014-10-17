@@ -18,14 +18,30 @@
 
 ## Purpose
 
-This tutorial demonstrates how to enable /disable in Android by the use of the Chaski framework. The complete code is available in the ChaskiApExample project at the [examples repository](https://github.com/chaski-framework/examples).
- 
-## Implementation 
-First of all, you need to bind your project to the Chaski framework. This can be accomplished in two ways, either you copy the binaries from the project or you set the Android properties of your project to link to the Chaski API. We will follow the latter approach. 
+This tutorial sketches how to build a Chaski-based app in order: 
 
-TBD Add Chaksi project in settings
+* To enable/disable a Wi-Fi access point, and 
+* To track for clients of your access point.
 
-### Manifest
+This tutorial assumes you are using Eclipse as your IDE. 
+
+The complete code is available in the ChaskiApExample project at the [examples repository](https://github.com/chaski-framework/examples).
+
+## Setup
+
+Create an Android project. 
+
+Add the binary, i.e. [chaskiapi.lib](x), into the libs folder of your Android project.
+
+## Layout
+
+The UI is quite minimalistic to serve the purpose. 
+
+TBD Image
+
+[Here](a) you find the corresponding layout file. 
+
+## Manifest
 Add the following permissions to the manifest.xml file of your project:
 
 ```    
@@ -48,154 +64,9 @@ Add [services](http://developer.android.com/guide/topics/manifest/service-elemen
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
 ```
 
-### Layout
+## Code
 
-In this application we used one toggle button to enable and disable the beacon, one button to update the beacon and four text views to display the Beacon status, Beacon SSID, Number of connected clients and IP addresses of clients.  In the res\layout folder of the project, you can find the activity_chaski_beacon.xml layout file. Change the layout file of your activity to the following.
-
-```
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context="chaski.beacon.example.ChaskiBeaconActivity" >
-
- <LinearLayout
-     android:layout_width="fill_parent"
-     android:layout_height="wrap_content"
-     android:orientation="vertical"
-     android:padding="5dp" >
-
-      <ToggleButton
-          android:id="@+id/toggleButton"
-          android:layout_width="match_parent"
-          android:layout_height="match_parent"
-          android:layout_weight="0.5"
-          android:enabled="false"
-          android:textOn="@string/label_enable"
-          android:textOff="@string/label_disable"
-          android:checked="false" 
-          android:onClick="onToggleClicked"/>
-
-     <Button
-         android:id="@+id/bUpdate"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         android:layout_weight="0.5"
-         android:enabled="false"
-         android:text="@string/update_label" />
-
- </LinearLayout>
- 
-  <LinearLayout
-      android:layout_width="fill_parent"
-      android:layout_height="wrap_content"
-      android:orientation="horizontal"
-      android:padding="10dp" >
-      
-      <TextView
-          android:id="@+id/tvBeaconsStatusLabel"
-          android:layout_width="match_parent"
-          android:layout_height="wrap_content"
-          android:layout_weight="0.5"
-          android:text="@string/status_label"
-          android:textAppearance="?android:attr/textAppearanceMedium" />
-      
-       <TextView
-           android:id="@+id/tvBeaconStatus"
-           android:layout_width="match_parent"
-           android:layout_height="wrap_content"
-           android:layout_weight="0.5"
-           android:text="@string/status_disabled"
-           android:textAppearance="?android:attr/textAppearanceMedium" />
-      
-      </LinearLayout>
- 
- 
-  <LinearLayout
-     android:layout_width="fill_parent"
-     android:layout_height="wrap_content"
-     android:orientation="horizontal"
-     android:padding="10dp" >
-      
-      <TextView
-          android:id="@+id/tvBeaconSSIDLabel"
-          android:layout_width="match_parent"
-          android:layout_height="wrap_content"
-          android:layout_weight="0.5"
-          android:text="@string/ssid"
-          android:textAppearance="?android:attr/textAppearanceMedium" />
-      
-      
-      <TextView
-          android:id="@+id/tvBeaconSSID"
-          android:layout_width="match_parent"
-          android:layout_height="wrap_content"
-          android:layout_weight="0.5"
-          android:textAppearance="?android:attr/textAppearanceMedium" />
-      
-      </LinearLayout>
- 
-      <LinearLayout
-     android:layout_width="fill_parent"
-     android:layout_height="wrap_content"
-     android:orientation="horizontal" 
-     android:padding="10dp">
-      
-      
- <TextView
-     android:id="@+id/tvNumberofClientsLabel"
-     android:layout_width="match_parent"
-     android:layout_height="wrap_content"
-     android:layout_weight="0.5"
-     android:text="@string/numberOfClients"
-     android:textAppearance="?android:attr/textAppearanceMedium" />
-
-<TextView
-     android:id="@+id/tvNumberofClients"
-     android:layout_width="match_parent"
-     android:layout_height="wrap_content"
-     android:layout_weight="0.5"
-     android:textAppearance="?android:attr/textAppearanceMedium" />
-     
- 
- </LinearLayout>
- 
- <LinearLayout
-     android:layout_width="fill_parent"
-     android:layout_height="wrap_content"
-     android:orientation="horizontal" 
-     android:padding="10dp">
-
-     
- <TextView
-     android:id="@+id/tvIPaddressesOfCLientsLabel"
-     android:layout_width="match_parent"
-     android:layout_height="wrap_content"
-     android:layout_weight="0.5"
-     android:text="@string/ipAddressesOfClients"
-     android:textAppearance="?android:attr/textAppearanceMedium" />
-     
- <TextView
-     android:id="@+id/tvIPaddressesOfCLients"
-     android:layout_width="match_parent"
-     android:layout_height="wrap_content"
-     android:layout_weight="0.5"
-     android:text=""
-     android:textAppearance="?android:attr/textAppearanceMedium" />
- 
-     </LinearLayout>
- 
-</LinearLayout>
-```
-
-The resulting layout should look like the following screenshot.
-
-TBD add image
-
-### Code
-
-In the src\ChaskiBeaconActivity.java class we define the [broadcast receiver](http://developer.android.com/reference/android/content/BroadcastReceiver.html). Broadcast receivers are used to receive events that are announced by system or other components (like services or other applications). The onReceive() method is called when the BroadcastReceiver is receiving an Intent broadcast. We override onReceive() method to handle different actions based on the broadcast which is received from the [WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class or the Chaski Service TBD put link.    
+In your activity class define the [broadcast receiver](http://developer.android.com/reference/android/content/BroadcastReceiver.html). Broadcast receivers are used to receive events that are announced by system or other components (like services or other applications). The onReceive() method is called when the BroadcastReceiver is receiving an Intent broadcast. We override onReceive() method to handle different actions based on the broadcast which is received from the [WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class or the Chaski Service TBD put link.    
 
 ```
 final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
