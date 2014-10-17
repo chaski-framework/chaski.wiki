@@ -2,20 +2,6 @@
 
 # How to Programatically Deploy a Wi-Fi Access Point with Chaski
 
-**Table of Contents**
-
-[Purpose](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#purpose)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Manifest](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#manifest)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Layout](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#layout)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Code](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#code)
-
-[Validate Implementation](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#validate-implementation)
-
-[Problems](https://github.com/chaski-framework/chaski/wiki/Tutorial-1#problems)
-
 ## Purpose
 
 This tutorial sketches how to build a Chaski-based app in order: 
@@ -23,26 +9,28 @@ This tutorial sketches how to build a Chaski-based app in order:
 * To enable/disable a Wi-Fi access point, and 
 * To track for clients of your access point.
 
-This tutorial assumes you are using Eclipse as your IDE. 
+Eclipse as an IDE. 
 
-The complete code is available in the ChaskiApExample project at the [examples repository](https://github.com/chaski-framework/examples).
+The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
 ## Setup
 
 Create an Android project. 
 
-Add the binary, i.e. [chaskiapi.lib](x), into the libs folder of your Android project.
+Download the [chaskiapi.jar](x) binary and add it into the **libs **folder of your Android project.
 
 ## Layout
 
-The UI is quite minimalistic to serve the purpose. 
+The screenshot below depicts the minimalistic UI. 
 
 TBD Image
 
 [Here](a) you find the corresponding layout file. 
 
 ## Manifest
-Add the following permissions to the manifest.xml file of your project:
+In Android using certain system services requires permissions; see [here](http://developer.android.com/reference/android/Manifest.permission.html).
+
+For this example you need to add the following permissions to your manifest (manifest.xml):
 
 ```    
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -58,7 +46,7 @@ Add the following permissions to the manifest.xml file of your project:
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
 ```
 
-Add [services](http://developer.android.com/guide/topics/manifest/service-element.html) to the manifest file.
+Also, add [services](http://developer.android.com/guide/topics/manifest/service-element.html) to the manifest file.
 
 ```
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
