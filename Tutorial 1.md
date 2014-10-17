@@ -18,7 +18,7 @@
 
 ## Purpose
 
-This tutorial demonstrates how to enable /disables an access point with Chaski. 
+This tutorial demonstrates how to enable /disable in Android by the use of the Chaski framework. The complete code is available in the ChaskiApExample project at the [examples repository](https://github.com/chaski-framework/examples).
  
 ## Implementation 
 First of all, you need to bind your project to the Chaski framework. This can be accomplished in two ways, either you copy the binaries from the project or you set the Android properties of your project to link to the Chaski API. We will follow the latter approach. 
@@ -26,7 +26,7 @@ First of all, you need to bind your project to the Chaski framework. This can be
 TBD Add Chaksi project in settings
 
 ### Manifest
-In order to have access to the network states, wifi state and etc., you should add the following permissions to the manifest.xml of your project:
+Add the following permissions to the manifest.xml file of your project:
 
 ```    
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -42,62 +42,10 @@ In order to have access to the network states, wifi state and etc., you should a
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
 ```
 
-Add [services](http://developer.android.com/guide/topics/manifest/service-element.html) to the manifest file. Any that are not declared there will not be seen by the system and will never be run. So, you need to add the following code to the manifest.xml file.
+Add [services](http://developer.android.com/guide/topics/manifest/service-element.html) to the manifest file.
 
 ```
-<service android:name="chaski.wifi.ap.WifiApService" android:label="WifiApService"></service>
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
-```
-
-Finally, the resulting AndroidManifest.xml file should look similar to the following listing.
-
-```
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="chaski.beacon.example"
-    android:versionCode="1"
-    android:versionName="1.0" >
-
-    <uses-sdk
-        android:minSdkVersion="8"
-        android:targetSdkVersion="19" />
-    
-    <uses-feature android:name="android.hardware.wifi" />
-    
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
-    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
-    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
-
-    <application
-        android:allowBackup="true"
-        android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name"
-        android:theme="@style/AppTheme" >
-        <activity
-            android:name="chaski.beacon.example.ChaskiBeaconActivity"
-            android:label="@string/app_name" 
-             android:screenOrientation="portrait">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-        
-        <service android:name="chaski.wifi.ap.WifiApService" android:label="WifiApService"></service>
-        <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
-        
-    </application>
-
-</manifest>
 ```
 
 ### Layout
@@ -543,21 +491,18 @@ Last but not least we need to add the code related to UI elements.
     }
 ```
 
-The complete code is available in the examples app project TBD put link.
-
-# Validate implementation
+# Explore
 
 Run your first Android app using the Chaski framework. 
 
 Play a bit around with the app to explore the feasibility. 
 
-Or go ahead and extend the code. 
+Try to connect with another device (smartphone, tablet, or laptop). 
 
-TBD screensot
+Or, go ahead and extend the code. 
 
 # Problems
 
-Things are not always working as they should during your Android development.This section gives an overview over typical problems and how to solve them.
 * Check the permissions in the Android manifest
 * Check if you have registered correctly to the broadcast receivers TBD put anchor to section
 * Anything else, which you could please extend the list for. Thanks :)
