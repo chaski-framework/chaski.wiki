@@ -26,7 +26,7 @@ Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of yo
 
 The screenshot below depicts the minimalistic UI. 
 
-TBD Image
+![UI of ChaskiApExample](https://github.com/chaski-framework/examples/blob/master/images/chaskiApExample.png)
 
 [Here](a) you find the corresponding layout file. 
 
