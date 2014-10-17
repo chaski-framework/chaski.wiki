@@ -16,7 +16,7 @@ The developed example application also tracks when devices connect to your acces
 
 #API
 
-Preliminary have a look at the [IChaskiService](c) interaface and [ChaskiConstants](b) classes.
+Preliminary have a look at the [IChaskiService]() interaface and [ChaskiConstants](b) classes.
 
 # Setup
 
@@ -28,7 +28,7 @@ Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of yo
 
 The screenshot below depicts the minimalistic UI. 
 
-![UI of ChaskiApExample](https://github.com/chaski-framework/examples/blob/master/images/chaskiApExample.png)
+![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/chaskiApExample.png)
 
 [Here](a) you find the corresponding layout file. 
 
@@ -61,7 +61,7 @@ Then, add the [service](http://developer.android.com/guide/topics/manifest/servi
 
 ## Bind to the Chaski Service
 
-We bind to the Chaski service via the [ServiceConnection interface](http://developer.android.com/reference/android/content/ServiceConnection.html)
+We bind to the Chaski service via the [ServiceConnection interface](http://developer.android.com/reference/android/content/ServiceConnection.html).
 
 ```
 private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
