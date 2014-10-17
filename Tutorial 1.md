@@ -1,6 +1,6 @@
 !!! This site is under construction !!!
 
-# How to Programatically Deploy a Wi-Fi hotspot with Chaski
+# How to Programatically Deploy a Wi-Fi Access Point with Chaski
 
 **Table of Contents**
 
@@ -18,7 +18,7 @@
 
 ## Purpose
 
-This class serves to enable /disables a Beacon related Chaski Services. The App contains a toggle button to enable and disable a Beacon (a Wi-Fi network prefixed with the following sequence *#% and containing some random data). Further, It has an update button to re-create a beacon with new SSID (started with *#%). If a client connects to the beacon, the app displays the number of connected clients and their IP addresses.
+This tutorial demonstrates how to enable /disables an access point with Chaski. 
  
 ## Implementation 
 First of all, you need to bind your project to the Chaski framework. This can be accomplished in two ways, either you copy the binaries from the project or you set the Android properties of your project to link to the Chaski API. We will follow the latter approach. 
@@ -42,7 +42,7 @@ In order to have access to the network states, wifi state and etc., you should a
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
 ```
 
-All [services](http://developer.android.com/guide/topics/manifest/service-element.html) must be represented by <service> elements in the manifest file. Any that are not declared there will not be seen by the system and will never be run. So, you need to add the following code to the manifest.xml file.
+Add [services](http://developer.android.com/guide/topics/manifest/service-element.html) to the manifest file. Any that are not declared there will not be seen by the system and will never be run. So, you need to add the following code to the manifest.xml file.
 
 ```
 <service android:name="chaski.wifi.ap.WifiApService" android:label="WifiApService"></service>
