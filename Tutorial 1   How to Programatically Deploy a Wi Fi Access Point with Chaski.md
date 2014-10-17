@@ -2,19 +2,19 @@
 
 # Prerequistites
 
-Android SDK 8
+Eclipse is used as an IDE. 
+
+The minimal API level is Android version 2.2.x (API Level 8). 
+
+The tutorial expects you to know about basic concepts in Android, but also enhanced concepts as [services](http://developer.android.com/guide/topics/manifest/service-element.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
+
+The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
 # Purpose
 
 This tutorial sketches how to use the Chaski framework in order to enable/disable a Wi-Fi access point. 
 
-The example app also tracks when devices connect to the access point, but his 
-
-Eclipse is used as an IDE. 
-
-The tutorial expects you to know about basic concepts in Android, but also enhanced concepts as [services](a), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
-
-The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
+The example app also tracks when devices connect to the access point, but for this we refer to the sources. 
 
 # Setup
 
@@ -104,6 +104,12 @@ To enable a Wi-Fi access point we need to call the **enableAp** method requiring
 
 ```
 mChaskiService.enableAp("MyNetwork","12345678");
+```
+
+And to disable the access point simply call.
+
+```
+mChaskiService.disableAp();
 ```
 
 ## Trace Chaski Events
