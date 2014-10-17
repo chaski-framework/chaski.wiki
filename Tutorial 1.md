@@ -9,7 +9,7 @@ This tutorial sketches how to build a Chaski-based app in order:
 * To enable/disable a Wi-Fi access point, and 
 * To track for clients of your access point.
 
-Eclipse as an IDE. 
+Eclipse is used as an IDE. 
 
 The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
