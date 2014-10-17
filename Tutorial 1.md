@@ -1,6 +1,4 @@
-!!! This site is under construction !!!
-
-# Prerequistites
+# Prerequisites
 
 Eclipse is used as an IDE. 
 
@@ -12,9 +10,13 @@ The complete code is available at the [examples repository](https://github.com/c
 
 # Purpose
 
-This tutorial sketches how to use the Chaski framework in order to enable/disable a Wi-Fi access point. 
+This tutorial sketches how to programatically deploy a Wi-Fi access point by the use of the Chaski framework. 
 
-The example app also tracks when devices connect to the access point, but for this we refer to the sources. 
+The developed example application also tracks when devices connect to your access point. 
+
+#API
+
+Preliminary have a look at the[IChaskiService](c) interaface and[ChaskiConstants](b) classes.
 
 # Setup
 
@@ -90,7 +92,7 @@ private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
 };
 ```
 
-We also add these lines in the **onCreate** method.
+To finally bind to the Chaski service, we also add these lines in the **onCreate** method.
 
 ```
 Intent serviceIntent=new Intent(); 
@@ -100,7 +102,7 @@ bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
 
 ## Enable/Disable the Access Point
 
-To enable a Wi-Fi access point we need to call the **enableAp** method requiring the definition of a network name and a password. Note that the password should have a length of eight characters.
+To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name and a password. Note that the password must have a length of eight characters. The network name (SSID) is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
 
 ```
 mChaskiService.enableAp("*#%Chaski","12345678");
@@ -114,7 +116,7 @@ mChaskiService.disableAp();
 
 ## Trace Chaski Events
 
-In order to be notified about access point related events, we need to register for those via a broadcast receiver.
+In order to be notified about access point or client(s) related events, we need to register for those via a broadcast receiver.
 
 ```
 IntentFilter chaskiFilter = new IntentFilter();
