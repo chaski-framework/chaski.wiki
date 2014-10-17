@@ -1,8 +1,6 @@
 !!! This site is under construction !!!
 
-# How to Programatically Deploy a Wi-Fi Access Point with Chaski
-
-## Purpose
+# Purpose
 
 This tutorial sketches how to build a Chaski-based app in order: 
 
@@ -15,13 +13,13 @@ The tutorial expects you to know about basic concepts in Android, but also enhan
 
 The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
-## Setup
+# Setup
 
 Create an Android project. 
 
 Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of your Android project.
 
-## Layout
+# Layout
 
 The screenshot below depicts the minimalistic UI. 
 
@@ -29,7 +27,7 @@ TBD Image
 
 [Here](a) you find the corresponding layout file. 
 
-## Manifest
+# Manifest
 In Android using certain system services requires permissions; see [here](http://developer.android.com/reference/android/Manifest.permission.html) for the complete list of permissions.
 
 For this example we need to add the following permissions to your manifest (manifest.xml):
@@ -54,9 +52,9 @@ Then, add the [service](http://developer.android.com/guide/topics/manifest/servi
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
 ```
 
-## Code
+# Code
 
-### Service Connection
+## Service Connection
 
 ```
 private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
@@ -87,7 +85,7 @@ private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
 };
 ```
 
-### Bind to Chaski Service
+## Bind to Chaski Service
 
 ```
 Intent serviceIntent=new Intent(); 
@@ -95,11 +93,11 @@ serviceIntent.setClass(this, ChaskiService.class);
 bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
 ```
 
-### Enable/Disable the Access Point
+## Enable/Disable the Access Point
 
-### Listen for Clients
+## Listen for Clients
 
-### Trace Chaski Events
+## Trace Chaski Events
 # Explore
 
 Run your first Android app using the Chaski framework. 
