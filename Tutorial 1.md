@@ -4,7 +4,7 @@ Eclipse is used as an IDE.
 
 The minimal API level is Android version 2.2.x (API Level 8). 
 
-The tutorial expects you to know about basic concepts in Android, but also enhanced concepts as [services](http://developer.android.com/guide/topics/manifest/service-element.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
+The tutorial expects you to know about basic concepts in Android, but also enhanced concepts as [services](http://developer.android.com/guide/components/services.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
 
 The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
@@ -125,7 +125,35 @@ chaskiFilter.addAction(ChaskiConstants.CLIENTS_STATE_ACTION);
 registerReceiver(mBroadcastReceiver, chaskiFilter);
 Log.d(TAG, "Registered broadcast receiver.");
 ```
+## Handle events
+```
+final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
+	@Override
+	public void onReceive(Context context, Intent intent) {
+		if (intent.getAction().equals(ChaskiConstants.AP_STATE_ACTION)) {
+			int currentStateAp = intent.getIntExtra(
+						ChaskiConstants.AP_STATE,
+						ChaskiConstants.CONNECTION_ERROR_STATE);
+
+			handleApStateChanged(currentStateAp);
+		}
+
+		// Getting the number of connected clients and their IP
+		if (intent.getAction().equals(ChaskiConstants.CLIENTS_STATE_ACTION)) {
+			if (intent
+					.hasExtra(ChaskiConstants.KEY_STRING_ARRAY_OF_CLIENTS)) {
+						String operationString = intent
+								.getStringExtra(ChaskiConstants.KEY_OPERATION_STRING);
+				Log.d(TAG, "operation String: " + operationString);
+				String[] clients = intent
+						.getStringArrayExtra(ChaskiConstants.KEY_STRING_ARRAY_OF_CLIENTS);
+				handleClientsStateActionChanged(clients);
+			}
+		}
+	}
+};
+```
 # Explore
 
 Run your first Android app using the Chaski framework. 
