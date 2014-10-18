@@ -68,9 +68,9 @@ private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
 			
 		Log.d(TAG, "Chaski service has been bound");
 			            
-        mChaskiService = ((ChaskiService.MyBinder)binder).getService();
+                mChaskiService = ((ChaskiService.MyBinder)binder).getService();
             
-        mToggleButtonAp.setEnabled(true);
+                mToggleButtonAp.setEnabled(true);
 	}
 	
 	@Override
