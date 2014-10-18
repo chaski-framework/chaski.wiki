@@ -6,7 +6,7 @@ The minimal API level is Android version 2.2.x (API Level 8).
 
 The tutorial expects you to know about enhanced concepts in Android as [services](http://developer.android.com/guide/components/services.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
 
-The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
+The complete code is available in the **ChaskiApExample** at the [examples repository](https://github.com/chaski-framework/examples).
 
 # Purpose
 
