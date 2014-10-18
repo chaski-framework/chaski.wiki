@@ -97,7 +97,7 @@ bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
 
 ## Enable/Disable the Access Point
 
-To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name, called SSID, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
+To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name, called SSID, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [tutorial 2](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
 
 ```
 mChaskiService.enableAp("*#%Chaski","chaskiGo");
