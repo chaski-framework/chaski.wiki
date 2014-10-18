@@ -155,7 +155,7 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 ##Remaining Code
 
-All the rest of the code to setup the UI, generate a random SSID, and more is contained in this [class file](xyz).
+All the rest of the code to setup the UI, handle the broadcasted events, and more is contained in this [class file](xyz).
 
 # Explore
 
