@@ -6,7 +6,7 @@ The minimal API level is Android version 2.2.x (API Level 8).
 
 The tutorial expects you to know about enhanced concepts in Android as [services](http://developer.android.com/guide/components/services.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
 
-The complete code is available in the **ChaskiApExample** at the [examples repository](https://github.com/chaski-framework/examples).
+The complete code is available in the **ChaskiClientExample** at the [examples repository](https://github.com/chaski-framework/examples).
 
 # Purpose
 
@@ -89,18 +89,20 @@ serviceIntent.setClass(this, ChaskiService.class);
 bindService(serviceIntent, conn, Context.BIND_AUTO_CREATE);
 ```
 
-## Enable/Disable the Access Point
+## Connect to an Access Point
 
-To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name, called SSID, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
+This example scans the environment for Wi-Fi network containing a certain prefix inside the SSID. 
 
-```
-mChaskiService.enableAp("*#%Chaski","12345678");
-```
-
-And to disable the access point simply call.
+, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
 
 ```
-mChaskiService.disableAp();
+mChaskiService.connectToAp(apSSIDWithBestSignal, "chaskiGo");
+```
+
+And to disconnect from a Wi-Fi network, in our case when clicking the disconnect button, we simply call.
+
+```
+mChaskiService.disconnectFromAp();
 ```
 
 ## Trace Chaski Events
@@ -109,10 +111,10 @@ In order to be notified about access point or client(s) related events, we need 
 
 ```
 IntentFilter chaskiFilter = new IntentFilter();
-chaskiFilter.addAction(ChaskiConstants.AP_STATE_ACTION);
-chaskiFilter.addAction(ChaskiConstants.CLIENTS_STATE_ACTION);
-registerReceiver(mBroadcastReceiver, chaskiFilter);
-Log.d(TAG, "Registered broadcast receiver.");
+chaskiFilter.addAction(WifiManager.WIFI_STATE_CHANGED_ACTION);
+chaskiFilter.addAction(WifiManager.SCAN_RESULTS_AVAILABLE_ACTION);
+chaskiFilter.addAction(ChaskiConstants.CONNECTION_STATE_ACTION);
+registerReceiver(mBroadcastReceiver, chaskiFilter);	
 ```
 ## Handle events accordingly...
 ```
@@ -120,28 +122,36 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 	@Override
 	public void onReceive(Context context, Intent intent) {
-		if (intent.getAction().equals(ChaskiConstants.AP_STATE_ACTION)) {
-			int currentStateAp = intent.getIntExtra(
-						ChaskiConstants.AP_STATE,
-						ChaskiConstants.CONNECTION_ERROR_STATE);
+             
+		 if(intent.getAction().equals(WifiManager.WIFI_STATE_CHANGED_ACTION)){
+			
+			int wifiState = intent.getIntExtra(WifiManager.EXTRA_WIFI_STATE, WifiManager.WIFI_STATE_UNKNOWN);
 
-			handleApStateChanged(currentStateAp);
+			handleWifiStateChanged(wifiState);
+			}
+			 
+			 
+		if(intent.getAction().equals(WifiManager.SCAN_RESULTS_AVAILABLE_ACTION)){
+				    		
+			if (mConnFlag){
+			        handleScanResult();
+			     }
 		}
-
-		// Getting the number of connected clients and their IP
-		if (intent.getAction().equals(ChaskiConstants.CLIENTS_STATE_ACTION)) {
-			if (intent
-					.hasExtra(ChaskiConstants.KEY_STRING_ARRAY_OF_CLIENTS)) {
-						String operationString = intent
-								.getStringExtra(ChaskiConstants.KEY_OPERATION_STRING);
-				Log.d(TAG, "operation String: " + operationString);
-				String[] clients = intent
-						.getStringArrayExtra(ChaskiConstants.KEY_STRING_ARRAY_OF_CLIENTS);
-				handleClientsStateActionChanged(clients);
+			 
+			  
+		if(intent.getAction().equals(ChaskiConstants.CONNECTION_STATE_ACTION)){
+			    	
+		    int connectionState = intent.getIntExtra(ChaskiConstants.CONNECTION_STATE , ChaskiConstants.CONNECTION_ERROR_STATE );
+			    	
+			String ssid = intent.getStringExtra(ChaskiConstants.KEY_SSID);
+			    	
+			String ipAddress = intent.getStringExtra(ChaskiConstants.KEY_IP_ADDRESS);
+			    	
+			handleConnectionStateChanged(connectionState, ssid, ipAddress);
+			    	
 			}
 		}
-	}
-};
+	};
 ```
 
 ##Remaining Code
@@ -150,13 +160,11 @@ All the rest of the code to setup the UI, generate a random SSID, and more is co
 
 # Explore
 
-Run your first Android app using the Chaski framework. 
+Run your Android app using the Chaski framework. 
 
-Play a bit around with the app to explore the feasibility. 
+Play a bit around with the app to explore its feasibility. 
 
-Try to connect with another device (smartphone, tablet, or laptop). 
-
-Or, go ahead and extend the code. 
+Try to connect with your device (smartphone, tablet, or laptop) to an access point, for example, with the app developed in [tutorial 1](https://github.com/chaski-framework/chaski/wiki/Tutorial-1) . 
 
 # Problems
 
