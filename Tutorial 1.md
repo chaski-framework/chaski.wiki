@@ -10,7 +10,7 @@ The complete code is available in the **ChaskiApExample** at the [examples repos
 
 # Purpose
 
-This tutorial sketches how to programatically deploy a Wi-Fi access point by the use of the Chaski framework. 
+This tutorial explains how to programatically deploy a Wi-Fi access point by the use of the Chaski framework. 
 
 The developed example application also tracks when devices connect to your access point. 
 
