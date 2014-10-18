@@ -26,7 +26,7 @@ Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of yo
 
 # Layout
 
-The screenshot below depicts the minimalistic UI. 
+The screenshot below depicts the minimalistic UI. The app contains one toggle button to enable/disable an access point, and a button to update the network name (SSID).
 
 ![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/chaskiApExample.png)
 
@@ -154,6 +154,11 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 	}
 };
 ```
+
+##Remaining Code
+
+All the rest of the code to setup the UI, generate a random SSID, and more is contained in this [class file](xyz).
+
 # Explore
 
 Run your first Android app using the Chaski framework. 
