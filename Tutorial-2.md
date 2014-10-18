@@ -91,9 +91,8 @@ bindService(serviceIntent, conn, Context.BIND_AUTO_CREATE);
 
 ## Connect to an Access Point
 
-This example scans the environment for Wi-Fi network containing a certain prefix inside the SSID. 
-
-, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
+This example scans the environment for Wi-Fi network containing a certain prefix ("*#%") inside the SSID. 
+To connect to a Wi-Fi network you need to add two parameters to the **connectToAp** method. Note that the password must have a length of eight characters. 
 
 ```
 mChaskiService.connectToAp(apSSIDWithBestSignal, "chaskiGo");
