@@ -4,7 +4,7 @@ Eclipse is used as an IDE.
 
 The minimal API level is Android version 2.2.x (API Level 8). 
 
-The tutorial expects you to know about basic concepts in Android, but also enhanced concepts as [services](http://developer.android.com/guide/components/services.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
+The tutorial expects you to know about enhanced concepts in Android as [services](http://developer.android.com/guide/components/services.html), [broadcast receivers](http://developer.android.com/reference/android/content/BroadcastReceiver.html).
 
 The complete code is available at the [examples repository](https://github.com/chaski-framework/examples).
 
@@ -39,19 +39,14 @@ For this example we need to add the following permissions to your manifest (mani
 
 ```
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
 <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
-<uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
-<uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
 <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
-<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 <uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.READ_PHONE_STATE" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-<uses-permission android:name="android.permission.WRITE_SETTINGS" />
 ```
 
-Then, add the [service](http://developer.android.com/guide/topics/manifest/service-element.html) element to the manifest that refers to the Chaski service.
+Then, add the [service](http://developer.android.com/guide/topics/manifest/service-element.html) element to the manifest to refer to the Chaski service.
 
 ```
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
@@ -102,7 +97,7 @@ bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
 
 ## Enable/Disable the Access Point
 
-To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name and a password. Note that the password must have a length of eight characters. The network name (SSID) is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
+To enable a Wi-Fi access point we need to call the **enableAp** method requiring as method parameters the definition of a network name, called SSID, and a password. Note that the password must have a length of eight characters. The SSID is prefixed with a "*#%" identifier, which we will exploit in [second tutorial](https://github.com/chaski-framework/chaski/wiki/Tutorial-2). 
 
 ```
 mChaskiService.enableAp("*#%Chaski","12345678");
