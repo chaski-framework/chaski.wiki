@@ -11,7 +11,9 @@ The main features of the Chaski framework include:
 
 Chaski originated from gaining promising experiences when exploring two mobile ad-hoc systems [#add links] for the emergency response domain. Promising core features were extracted into the generic Chaski framework to support any Android programmers to develop rapidly apps using the Wi-Fi tethering feature.
 
-The code for deploying contains parts which use via [Java Reflection](http://docs.oracle.com/javase/tutorial/reflect/) a hidden API in order to create programmatically a Wi-Fi network. On some Android devices, such as HTC devices, tests revealed that the firmware blocked the access to the hidden methods of the [android.net.wifi.WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class.
+The code for deploying contains parts which use via [Java Reflection](http://docs.oracle.com/javase/tutorial/reflect/) a hidden API in order to create programmatically a Wi-Fi access point. 
+
+On some Android devices, such as HTC devices, tests revealed that the firmware blocked the access to the hidden methods of the [android.net.wifi.WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class.
 
 This page documents the API (#add link). 
 
