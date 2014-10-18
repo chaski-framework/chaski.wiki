@@ -28,6 +28,8 @@ The screenshot below depicts the minimalistic UI. The app contains one button to
 
 ![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/scanningForAps.png)
 
+When your phone connected to a Wi-Fi network, it shows the name of the network (SSID) and the IP address which was assigned to your device.
+
 ![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/connectedToAp.png)
 
 [Here](a) you find the corresponding layout file. 
@@ -59,32 +61,24 @@ Then, add the [service](http://developer.android.com/guide/topics/manifest/servi
 We bind to the Chaski service via the [ServiceConnection interface](http://developer.android.com/reference/android/content/ServiceConnection.html).
 
 ```
-private ServiceConnection chaskiServiceConnection = new ServiceConnection() {
+private ServiceConnection conn = new ServiceConnection() {
 
-	@Override
-	public void onServiceConnected(ComponentName name, IBinder binder) {
-		
-		mBoundToChaskiService = true;
-			
-		Log.d(TAG, "Chaski service has been bound");
-			            
-        mChaskiService = ((ChaskiService.MyBinder)binder).getService();
-            
-         ...
-	}
-	
-	@Override
-	public void onServiceDisconnected(ComponentName name) {
-		
-		Log.d(TAG, "Chaski service has been unbound");
-			
-		mToggleButtonAp.setEnabled(false);
-			
-		mBoundToChaskiService = false;
-			   
-	}	
-			
-};
+		@Override
+		public void onServiceConnected(ComponentName name, IBinder binder) {
+
+			mChaskiService = ((ChaskiService.MyBinder) binder).getService();
+			Log.d(TAG, "Chaski service has been bound");
+			mBoundToChaskiService = true;
+		}
+
+		@Override
+		public void onServiceDisconnected(ComponentName name) {
+			Log.d(TAG, "Chaski service has been unbound");
+			mBoundToChaskiService = false;
+
+		}
+
+	};
 ```
 
 To finally bind to the Chaski service, we also add these lines in the **onCreate** method.
@@ -92,7 +86,7 @@ To finally bind to the Chaski service, we also add these lines in the **onCreate
 ```
 Intent serviceIntent=new Intent(); 
 serviceIntent.setClass(this, ChaskiService.class);
-bindService(serviceIntent, chaskiServiceConnection, Context.BIND_AUTO_CREATE);
+bindService(serviceIntent, conn, Context.BIND_AUTO_CREATE);
 ```
 
 ## Enable/Disable the Access Point
