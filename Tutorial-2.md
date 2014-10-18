@@ -169,5 +169,5 @@ Try to connect with your device (smartphone, tablet, or laptop) to an access poi
 # Problems
 
 * Check the permissions in the Android manifest
-* Check if you have registered correctly to the broadcast receivers TBD put anchor to section
-* Anything else, which you could please extend the list for. Thanks :)
+* Check if you have registered correctly to the broadcast receivers
+* Anything else; please extend the list for this. Thanks :-)
