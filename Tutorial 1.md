@@ -16,7 +16,7 @@ The developed example application also tracks when devices connect to your acces
 
 #API
 
-Preliminary have a look at the [IChaskiService](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/ChaskiConstants.html) interaface and [ChaskiConstants](b) classes.
+Preliminary have a look at the [IChaskiService](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/IChaskiService.html) interaface and [ChaskiConstants](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/ChaskiConstants.html) classes.
 
 # Setup
 
@@ -30,10 +30,10 @@ The screenshot below depicts the minimalistic UI. The app contains one toggle bu
 
 ![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/chaskiApExample.png)
 
-[Here](a) you find the corresponding layout file. 
+[Here](https://raw.githubusercontent.com/chaski-framework/examples/master/ChaskiApExample/res/layout/activity_chaski_ap.xml) you find the corresponding layout file. 
 
 # Manifest
-In Android using certain system services requires permissions; see [here](http://developer.android.com/reference/android/Manifest.permission.html) for the complete list of permissions.
+In Android using certain system services requires permissions; see [the Android documentation](http://developer.android.com/reference/android/Manifest.permission.html) for the complete list of permissions.
 
 For this example we need to add the following permissions to your manifest (manifest.xml):
 
