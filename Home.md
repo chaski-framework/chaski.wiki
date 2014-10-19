@@ -15,7 +15,7 @@ The main features of the Chaski framework include:
 * Connecting to a Wi-Fi access point
 * Querying the number of Wi-Fi clients
 
-Chaski originated from gaining promising experiences when exploring two mobile ad-hoc systems [#add links] for the emergency response domain. Both systems enable the ad-hoc construction of Wi-Fi infrastructure networks to enable  serendipitous communications between Android devices. Promising core features were extracted into the generic Chaski framework to support any Android programmers to develop rapidly apps using the Wi-Fi tethering feature.
+In the frame of my PhD I developed inside the emergency response domain two mobile ad-hoc systems ([Help Beacons](http://dl.acm.org/citation.cfm?id=2557002) and [Local Cloud](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=5&cad=rja&uact=8&ved=0CEYQFjAE&url=http%3A%2F%2Fiscram2014.ist.psu.edu%2Fsites%2Fdefault%2Ffiles%2Fmisc%2Fproceedings%2Fp35.pdf&ei=cGlDVIn4Jaq_ygO0x4DQCA&usg=AFQjCNFYIU2X0kwRgO1Hk5DKwRF76PcWDA&sig2=6WY9eWQzv9KE_sP0yh39bQ&bvm=bv.77648437,d.ZWU)). Both systems enable  serendipitous communications between Android devices. Promising (and at the same time generalizable) core features of both systems were extracted into the Chaski framework with the goal to support any Android programmers to develop rapidly apps based on Wi-Fi infrastructure networks.
 
 The code for deploying contains parts which use via [Java Reflection](http://docs.oracle.com/javase/tutorial/reflect/) a hidden API in order to create programmatically a Wi-Fi access point. 
 
