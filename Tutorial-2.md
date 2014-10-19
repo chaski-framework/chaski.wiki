@@ -14,13 +14,13 @@ This tutorial demonstrates how to connect to a Wi-Fi access point by the use of 
 
 #API
 
-Preliminary have a look at the [IChaskiService]() interaface and [ChaskiConstants](b) classes.
+Preliminary have a look at the [IChaskiService](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/IChaskiService.html) interaface and [ChaskiConstants](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/ChaskiConstants.html) classes.
 
 # Setup
 
 Create an Android project. 
 
-Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of your Android project.
+Download the [chaski.jar](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/binaries/chaski.jar) binary and add it into the **libs** folder of your Android project.
 
 # Layout
 
@@ -32,10 +32,10 @@ When your phone connected to a Wi-Fi network, it shows the name of the network (
 
 ![UI of ChaskiApExample](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/images/connectedToAp.png)
 
-[Here](a) you find the corresponding layout file. 
+[Here](https://github.com/chaski-framework/examples/blob/master/ChaskiClientExample/res/layout/activity_chaski_client.xml) you find the corresponding layout file. 
 
 # Manifest
-In Android using certain system services requires permissions; see [here](http://developer.android.com/reference/android/Manifest.permission.html) for the complete list of permissions.
+In Android using certain system services requires permissions; see [the Android documentation](http://developer.android.com/reference/android/Manifest.permission.html) for the complete list of permissions.
 
 For this example we need to add the following permissions to your manifest (manifest.xml):
 
@@ -155,7 +155,7 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 ##Remaining Code
 
-All the rest of the code to setup the UI, handle the broadcasted events, and more is contained in this [class file](xyz).
+All the rest of the code to setup the UI, handle the broadcasted events, and more is contained in the main activity [class file](https://github.com/chaski-framework/examples/blob/master/ChaskiClientExample/src/chaski/client/example/ChaskiClientActivity.java) and the related Android files.
 
 # Explore
 
