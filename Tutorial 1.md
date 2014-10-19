@@ -152,7 +152,7 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 ##Remaining Code
 
-All the rest of the code to setup the UI, generate a random SSID, and more is contained in this [class file](https://github.com/chaski-framework/examples/blob/master/ChaskiApExample/src/chaski/client/example/ChaskiApActivity.java) and the related Android files.
+All the rest of the code to setup the UI, generate a random SSID, and more is contained in the main activity called  ChaskiApActivity.java and the related files in the [ChaskiApExample project](https://github.com/chaski-framework/examples/tree/master/ChaskiApExample).
 
 # Explore
 
