@@ -16,13 +16,13 @@ The developed example application also tracks when devices connect to your acces
 
 #API
 
-Preliminary have a look at the [IChaskiService]() interaface and [ChaskiConstants](b) classes.
+Preliminary have a look at the [IChaskiService](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/doc/chaski/api/ChaskiConstants.html) interaface and [ChaskiConstants](b) classes.
 
 # Setup
 
 Create an Android project. 
 
-Download the [chaskiapi.jar](x) binary and add it into the **libs** folder of your Android project.
+Download the [chaski.jar](https://github.com/chaski-framework/chaski-framework.github.io/blob/master/binaries/chaski.jar) binary and add it into the **libs** folder of your Android project.
 
 # Layout
 
