@@ -21,6 +21,4 @@ The code for deploying contains parts which use via [Java Reflection](http://doc
 
 On some Android devices, such as HTC devices, tests revealed that the firmware blocked the access to the hidden methods of the [android.net.wifi.WifiManager](http://developer.android.com/reference/android/net/wifi/WifiManager.html) class.
 
-This page documents the API (#add link). 
-
-Though, the easiest way is to see how to use the Chaski framework is to follow the [getting started](https://github.com/chaski-framework/chaski/wiki/Getting-Started) section.
+The easiest way is to see how to use the Chaski framework is to follow the [getting started](https://github.com/chaski-framework/chaski/wiki/Getting-Started) section. 
