@@ -20,7 +20,7 @@ Preliminary have a look at the [IChaskiService](https://github.com/chaski-framew
 
 Create an Android project. 
 
-Download the [chaskiapi.jar](binaries\chaskiapi.jar) binary and add it into the **libs** folder of your Android project.
+Download the [chaskiapi.jar](.gitignore) binary and add it into the **libs** folder of your Android project.
 
 # Layout
 
