@@ -155,7 +155,7 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 ##Remaining Code
 
-All the rest of the code to setup the UI, handle the broadcasted events, and more is contained in the main activity [class file](https://github.com/chaski-framework/examples/blob/master/ChaskiClientExample/src/chaski/client/example/ChaskiClientActivity.java) and the related Android files.
+All the rest of the code to setup the UI, handle the broadcasted events, and more is contained in the main activity called ChaskiClientActivity.java and the related files inside the [Android project](https://github.com/chaski-framework/examples/tree/master/ChaskiClientExample).
 
 # Explore
 
