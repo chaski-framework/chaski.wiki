@@ -1,6 +1,6 @@
 # Welcome to the Chaski wiki! 
 
-_Chaski framework - a Lightweight Framework for Wi-Fi Tethering in Android_
+_Chaski framework - a Lightweight Framework for Wi-Fi Networking in Android_
 
 Chaski is a minimalistic, generic framework for Android supporting the tethering between off-the-shelf Android devices. 
 
