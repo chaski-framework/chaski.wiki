@@ -1,6 +1,8 @@
 # Name
 
-Chaski were agile and highly trained runners that delivered messages etc (see [Wikipedia](http://en.wikipedia.org/wiki/Chaski)).
+"The Chasquis (also Chaskis) were agile and highly trained runners that delivered messages,[1] royal delicacies such as fish[2] and other objects throughout the Inca Empire, principally in the service of the Sapa Inca." (see [Wikipedia](http://en.wikipedia.org/wiki/Chaski)) 
+
+Inspired by this the Chaski framework was developed to allow for straightforward networking of neighboring smartphones.
 
 # Evolution of the framework
 
