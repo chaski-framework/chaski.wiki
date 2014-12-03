@@ -54,6 +54,12 @@ Then, add the [service](http://developer.android.com/guide/topics/manifest/servi
 <service android:name="chaski.api.ChaskiService" android:label="ChaskiService"></service>
 ```
 
+As it is recommend to declare which hardware and/or software feature an application is using, add above the permissions the following line. 
+
+```
+<uses-feature android:name="android.hardware.wifi" />
+```
+
 # Code
 
 ## Bind to the Chaski Service
