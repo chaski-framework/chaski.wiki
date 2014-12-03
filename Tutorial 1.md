@@ -158,6 +158,8 @@ final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
 
 All the rest of the code to setup the UI, generate a random SSID, and more is contained in the main activity called  **ChaskiApActivity.java** and the related files in the [ChaskiApExample project](https://github.com/chaski-framework/examples/tree/master/ChaskiApExample).
 
+Note: By default Chaski only broadcasts the IP/MAC addresses that are registered in the ARP cache. This might include inactive clients. In order to retrieve the "actual" number of clients or the actual list of IP addresses of clients, Chaski offers two methods **triggerNumberOfClients** and **triggerIpAddressesOfValidClients**.
+
 # Explore
 
 Run your first Android app using the Chaski framework. 
